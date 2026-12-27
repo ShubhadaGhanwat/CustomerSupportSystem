@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CustomerSupportSystem.Application/CustomerSupportSystem.Application.csproj" />
+  <Project Path="CustomerSupportSystem.Domain/CustomerSupportSystem.Domain.csproj" />
+  <Project Path="CustomerSupportSystem.Infrastructure/CustomerSupportSystem.Infrastructure.csproj" />
+  <Project Path="WebApplication1/CustomerSupportSystem.API.csproj" />
+</Solution>
