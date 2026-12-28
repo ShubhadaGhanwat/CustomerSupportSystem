@@ -25,7 +25,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Identity\" />
     <Folder Include="Migrations\" />
     <Folder Include="Persistence\Migartions\" />
     <Folder Include="Persistence\Configurations\" />
